@@ -1,0 +1,32 @@
+export interface IRadioProps {
+  inputName?: string | undefined;
+  value?: number | string | undefined;
+  id?: string | undefined;
+  tabIndex?: number | undefined;
+  checked?: boolean;
+  required?: boolean;
+  disabled?: boolean;
+  onChangeFunc: (e: React.ChangeEvent<HTMLInputElement>) => void;
+  onFocus?: (e: React.ChangeEvent<HTMLInputElement>) => void;
+  readOnly?: boolean;
+  inputClassName?: string;
+  radioLabel?: string;
+  radioWrapClass?: string;
+  radioBox?: boolean;
+  labelIcon?: React.ReactNode;
+  labelIconClassName?: string;
+  labelClassName?: string;
+  parentClassName?: string;
+  inputWrapClassName?: string;
+  radioLabelClassName?: string;
+  labelHtmlFor?: string;
+  labelIconPosition?: 'left' | 'right';
+  labelIconSize?: number;
+  labelIconColor?: string;
+  labelIconBgColor?: string;
+  labelIconBorderColor?: string;
+  labelIconBorderRadius?: string;
+  labelIconBorderWidth?: number;
+  labelIconBorderStyle?: string;
+  labelName?: string;
+}
